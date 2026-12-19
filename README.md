@@ -25,6 +25,7 @@
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat&logo=svelte&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=flat&logo=gnu-bash&logoColor=white)
 
@@ -40,6 +41,8 @@
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat&logo=githubcopilot&logoColor=white)
 ![OpenCode](https://img.shields.io/badge/OpenCode-211E1E?style=flat&logo=opencode&logoColor=white)
+[![Oh My OpenCode](https://img.shields.io/badge/Oh_My_OpenCode-211E1E?style=flat&logo=opencode&logoColor=white)](https://github.com/code-yeongyu/oh-my-opencode)
+[![Pi](https://img.shields.io/badge/Pi_coding_agent-000000?style=flat)](https://github.com/badlogic/pi-mono)
 ![Agentic coding](https://img.shields.io/badge/Agentic_coding-human_in_the_loop-6E40C9?style=flat&logo=anthropic&logoColor=white)
 
 I code with agents every day, and I build the harness around them: hooks, skills, reviews and CI checks, so their output stays verifiable.
