@@ -43,6 +43,13 @@
 ![OpenCode](https://img.shields.io/badge/OpenCode-211E1E?style=flat&logo=opencode&logoColor=white)
 [![Oh My OpenCode](https://img.shields.io/badge/Oh_My_OpenCode-211E1E?style=flat&logo=opencode&logoColor=white)](https://github.com/code-yeongyu/oh-my-opencode)
 [![Pi](https://img.shields.io/badge/Pi_coding_agent-000000?style=flat)](https://github.com/badlogic/pi-mono)
+
+**LLM APIs**
+
+![Claude API](https://img.shields.io/badge/Claude_API_%28Anthropic_SDK%29-191919?style=flat&logo=anthropic&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
 ![Agentic coding](https://img.shields.io/badge/Agentic_coding-human_in_the_loop-6E40C9?style=flat&logo=anthropic&logoColor=white)
 
 I code with agents every day, and I build the harness around them: hooks, skills, reviews and CI checks, so their output stays verifiable.
@@ -55,7 +62,7 @@ Most of my open source moved to **[GitLab](https://gitlab.com/MMerzouke)**. GitH
 
 ### Git & CLI
 
-- [**pgit**](https://gitlab.com/MMerzouke/pgit) — K9s-style TUI for git operations across many repositories, in Rust
+- [**pgit**](https://gitlab.com/MMerzouke/pgit) — K9s-style TUI for git operations across many repositories, in Rust, with local LLMs through Ollama
 - [**homebrew-tap**](https://gitlab.com/MMerzouke/homebrew-tap) — `brew install` for my CLIs
 - [**meta-helper**](https://gitlab.com/MMerzouke/meta-helper) — builds `.meta` files from role and filter criteria for `mateodelnorte/meta`
 - [**dotfiles**](https://gitlab.com/MMerzouke/dotfiles) — macOS zsh in a bare git repo: one file per topic, secrets out, guarded by hooks and CI
