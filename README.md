@@ -35,10 +35,14 @@
 ![HashiCorp Vault](https://img.shields.io/badge/Vault-FFEC6E?style=flat&logo=vault&logoColor=black)
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat&logo=gitlab&logoColor=white)
 
-**Currently obsessed with**
+**AI & Agentic coding**
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
-![AI agents](https://img.shields.io/badge/AI%20agents%20%2B%20guardrails-FF6B6B?style=flat&logo=anthropic&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat&logo=githubcopilot&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-211E1E?style=flat&logo=opencode&logoColor=white)
+![Agentic coding](https://img.shields.io/badge/Agentic_coding-human_in_the_loop-6E40C9?style=flat&logo=anthropic&logoColor=white)
+
+I code with agents every day, and I build the harness around them: hooks, skills, reviews and CI checks, so their output stays verifiable.
 
 ---
 
